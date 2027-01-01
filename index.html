@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#174d2c">
+  <meta name="description" content="Rushi Foods — traditional flavours, made with care. Browse masala powders and sweets.">
+  <title>Rushi Foods | Traditional Taste</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#home" aria-label="Rushi Foods home"><img class="brand-logo" src="assets/rushi-logo.png" alt="Rushi Foods, Taster's choice"></a>
+  <nav class="main-nav" aria-label="Main navigation">
+    <a class="active" href="#home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 11 9-8 9 8v10h-6v-6H9v6H3z"/></svg><span data-i18n="home">Home</span></a>
+    <a href="#category-cards"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span data-i18n="shop">Products</span></a>
+    <a href="#story"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg><span data-i18n="ourStory">About Us</span></a>
+    <a href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-4.6A8.5 8.5 0 1 1 20.5 11.5Z"/><path d="M8.5 8.5c.4 2.5 2.5 4.6 5 5l1-1 2 1-.6 2c-4.2.7-8.7-3.8-8-8l2-.6 1 2z"/></svg><span data-i18n="contact">Contact</span></a>
+  </nav>
+  <div class="header-actions">
+    <button class="cart-button" id="openCart" type="button" aria-label="Open cart"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M3 5h3l2.4 13.2a2 2 0 0 0 2 1.7h10.8a2 2 0 0 0 1.9-1.5L25 9H7"/><circle cx="11" cy="24" r="1.7"/><circle cx="21" cy="24" r="1.7"/></svg><span class="cart-count" id="cartCount">0</span></button>
+    <div class="language-switch" aria-label="Choose language">
+      <button class="active" id="languageEnglish" type="button" aria-pressed="true">EN</button>
+      <button id="languageToggle" type="button" aria-pressed="false">தமிழ்</button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="hero hero-slider" id="home" aria-label="Rushi Foods highlights">
+    <div class="hero-slide active" data-slide="0">
+      <div class="hero-copy"><h1>Rushi Foods</h1><p class="hero-tagline" data-i18n="heroTagline">Traditional Taste, Made with Care</p><p class="hero-description" data-i18n="heroDescription">Homemade Masalas, Traditional Sweets and More...</p><div class="hero-benefits"><span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M25 5C13 5 6 11 6 21c0 4 3 7 7 6C23 25 27 16 25 5Z"/><path d="M7 27c4-8 8-12 14-17"/></svg><span>Pure &amp;<br>Natural</span></span><span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="m16 3 11 4v8c0 7-5 12-11 15C10 27 5 22 5 15V7z"/><path d="m11 16 4 4 7-8"/></svg><span>Hygienic<br>Preparation</span></span><span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 27S4 20 4 11a6 6 0 0 1 12-1 6 6 0 0 1 12 1c0 9-12 16-12 16Z"/></svg><span>Made with<br>Love</span></span></div><a class="primary-link" href="#category-cards" data-i18n="exploreProducts">Explore Our Products <span>→</span></a></div>
+      <div class="hero-scene"><img src="assets/rushi-banner-rustic.jpg" alt="Traditional flavours made with care, with rustic spice bowls"></div>
+    </div>
+    <div class="hero-slide" data-slide="1">
+      <div class="hero-copy"><h1>Rushi Foods</h1><p class="hero-tagline">Everyday meals, extra flavour</p><p class="hero-description">Discover traditional podi blends made for your family's table.</p><div class="hero-benefits"><span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M25 5C13 5 6 11 6 21c0 4 3 7 7 6C23 25 27 16 25 5Z"/><path d="M7 27c4-8 8-12 14-17"/></svg><span>Pure &amp;<br>Natural</span></span><span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="m16 3 11 4v8c0 7-5 12-11 15C10 27 5 22 5 15V7z"/><path d="m11 16 4 4 7-8"/></svg><span>Hygienic<br>Preparation</span></span><span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 27S4 20 4 11a6 6 0 0 1 12-1 6 6 0 0 1 12 1c0 9-12 16-12 16Z"/></svg><span>Made with<br>Love</span></span></div><a class="primary-link" href="#category-cards">Explore Our Products <span>→</span></a></div>
+      <div class="hero-scene"><img src="assets/rushi-banner-products.jpg" alt="Rushi Foods masala products and traditional sweets"></div><p class="hero-side-note">Taste the<br>Tradition</p>
+    </div>
+    <div class="hero-slide" data-slide="2">
+      <div class="hero-copy"><h1>Rushi Foods</h1><p class="hero-tagline">Made to share, made with love</p><p class="hero-description">Bring a little tradition to every celebration with our homemade sweets.</p><div class="hero-benefits"><span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M25 5C13 5 6 11 6 21c0 4 3 7 7 6C23 25 27 16 25 5Z"/><path d="M7 27c4-8 8-12 14-17"/></svg><span>Pure &amp;<br>Natural</span></span><span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="m16 3 11 4v8c0 7-5 12-11 15C10 27 5 22 5 15V7z"/><path d="m11 16 4 4 7-8"/></svg><span>Hygienic<br>Preparation</span></span><span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 27S4 20 4 11a6 6 0 0 1 12-1 6 6 0 0 1 12 1c0 9-12 16-12 16Z"/></svg><span>Made with<br>Love</span></span></div><a class="primary-link" href="#products">Explore Our Products <span>→</span></a></div>
+      <div class="hero-scene"><img src="assets/rushi-banner-ingredients.jpg" alt="Traditional ingredients and homemade spice preparation"></div><p class="hero-side-note">Taste the<br>Tradition</p>
+    </div>
+    <div class="hero-slide" data-slide="3"><div class="hero-scene"><img src="assets/rushi-banner-homemade.jpg" alt="Homemade goodness and family recipes from Rushi Foods"></div></div>
+    <div class="hero-slide" data-slide="4"><div class="hero-scene"><img src="assets/rushi-banner-recommended.jpg" alt="Rushi Foods recommended banner with spices, sweets and family favourites"></div></div>
+    <div class="slider-controls"><button type="button" id="heroPrev" aria-label="Previous slide">‹</button><div class="slider-dots"><button class="active" data-go="0" aria-label="Slide 1"></button><button data-go="1" aria-label="Slide 2"></button><button data-go="2" aria-label="Slide 3"></button><button data-go="3" aria-label="Slide 4"></button><button data-go="4" aria-label="Slide 5"></button></div><button type="button" id="heroNext" aria-label="Next slide">›</button></div>
+  </section>
+
+  <section class="category-section" id="category-cards">
+    <h2 data-i18n="ourProducts">Our Products</h2>
+    <div class="category-grid">
+      <a class="category-card" href="#products" data-home-category="masala"><span class="category-image"><img src="assets/category-masala.png" alt=""></span><span class="category-label"><span data-i18n="masala">Masala powders</span><i aria-hidden="true">↗</i></span></a>
+      <a class="category-card" href="#products" data-home-category="sweets"><span class="category-image"><img src="assets/category-sweets.png" alt=""></span><span class="category-label"><span data-i18n="sweets">Sweets</span><i aria-hidden="true">↗</i></span></a>
+      <a class="category-card" href="#products" data-home-category="snacks"><span class="category-image"><img src="assets/category-snacks.png" alt=""></span><span class="category-label"><span data-i18n="snacks">Snacks</span><i aria-hidden="true">↗</i></span></a>
+      <a class="category-card" href="#products" data-home-category="moringa" data-home-product="moringa-leaf-powder"><span class="category-image"><img src="assets/category-moringa.png" alt=""></span><span class="category-label"><span data-i18n="moringa">Moringa Powder</span><i aria-hidden="true">↗</i></span></a>
+      <a class="category-card" href="#products" data-home-category="other"><span class="category-image"><img src="assets/category-other.png" alt=""></span><span class="category-label"><span data-i18n="otherProducts">Other Products</span><i aria-hidden="true">↗</i></span></a>
+    </div>
+  </section>
+
+  <section class="products-section" id="products">
+    <div class="section-heading"><div><p class="eyebrow" data-i18n="ourCollection">OUR COLLECTION</p><h2 data-i18n="shopFavourites">Shop our favourites</h2></div><p data-i18n="catalogueIntro">A small selection of traditional favourites.</p></div>
+    <div class="toolbar"><div class="category-tabs" id="categoryTabs"></div><label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search products..." data-i18n-placeholder="searchPlaceholder"></label></div>
+    <div class="product-grid" id="productGrid"><p class="loading">Loading products…</p></div>
+  </section>
+
+  <section class="story-section" id="story"><div class="story-mark">R</div><div><p class="eyebrow" data-i18n="fromOurFamily">FROM OUR FAMILY TO YOURS</p><h2 data-i18n="storyTitle">Good food brings everyone together.</h2><p data-i18n="storyText">Rushi Foods is a family business sharing the flavours we love. Browse our products and message us directly to place an order.</p></div></section>
+  <section class="contact-section" id="contact"><div><p class="eyebrow" data-i18n="haveAQuestion">HAVE A QUESTION?</p><h2 data-i18n="talkToUs">We'd love to hear from you.</h2></div><a class="whatsapp-link" id="contactWhatsApp" href="#" target="_blank" rel="noopener">Chat on WhatsApp ↗</a></section>
+</main>
+<footer><a class="footer-brand" href="#">Rushi Foods</a><span>© <span id="year"></span> Rushi Foods</span><span data-i18n="footerNote">Made with care. Shared with love.</span></footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+  <div class="drawer-header"><div><p class="eyebrow" data-i18n="yourSelection">YOUR SELECTION</p><h2 data-i18n="yourCart">Your cart</h2></div><button class="icon-button" id="closeCart" aria-label="Close cart">×</button></div>
+  <div id="cartItems" class="cart-items"></div>
+  <div class="cart-bottom">
+    <div class="cart-total"><span data-i18n="subtotal">Subtotal</span><strong id="cartTotal">₹0</strong></div>
+    <p class="fine-print" data-i18n="deliveryNote">Delivery charges and final availability will be confirmed on WhatsApp.</p>
+    <button class="primary-button full" id="checkoutButton" data-i18n="continueOrder">Continue to order</button>
+  </div>
+</aside>
+
+<div class="modal-backdrop" id="checkoutModal">
+  <form class="checkout-modal" id="checkoutForm">
+    <div class="drawer-header"><div><p class="eyebrow" data-i18n="almostThere">ALMOST THERE</p><h2 data-i18n="deliveryDetails">Your details</h2></div><button class="icon-button" type="button" id="closeCheckout" aria-label="Close">×</button></div>
+    <label><span data-i18n="fullName">Name</span><input name="customerName" required maxlength="80" autocomplete="name"></label>
+    <label><span data-i18n="mobileNumber">Mobile number</span><input name="mobile" required maxlength="20" autocomplete="tel" placeholder="+91..."></label>
+    <label><span data-i18n="deliveryAddress">Delivery address / area</span><textarea name="address" required maxlength="400" rows="3"></textarea></label>
+    <label><span data-i18n="orderNotes">Notes (optional)</span><textarea name="notes" maxlength="300" rows="2"></textarea></label>
+    <div class="checkout-summary"><span data-i18n="orderSubtotal">Order subtotal</span><strong id="checkoutTotal">₹0</strong></div>
+    <p class="fine-print" data-i18n="whatsappDisclosure">WhatsApp will open with your order details. Please press Send in WhatsApp to submit your order.</p>
+    <button class="primary-button full" type="submit"><span data-i18n="sendWhatsApp">Send order on WhatsApp</span> ↗</button>
+    <p class="form-error" id="formError" role="alert"></p>
+  </form>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>

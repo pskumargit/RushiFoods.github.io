@@ -1,0 +1,122 @@
+[
+  {
+    "id": "idli-chutney-powder",
+    "category": "masala",
+    "name": {
+      "en": "Idli Chutney Powder",
+      "ta": "இட்லி பொடி"
+    },
+    "description": {
+      "en": "Traditional chutney powder made with chickpea lentils, black gram, red chilli, garlic and salt.",
+      "ta": "கடலைப்பருப்பு, உளுத்தம்பருப்பு, சிவப்பு மிளகாய், பூண்டு மற்றும் உப்பு சேர்த்து தயாரிக்கப்பட்ட பாரம்பரிய இட்லி பொடி."
+    },
+    "image": "assets/IdliChutneyPowder.jpg",
+    "variants": [
+      {
+        "id": "250g",
+        "label": {
+          "en": "250 g",
+          "ta": "250 கிராம்"
+        },
+        "price": 110
+      }
+    ],
+    "active": true
+  },
+  {
+    "id": "curry-leaf-powder",
+    "category": "masala",
+    "name": {
+      "en": "Curry Leaf Powder",
+      "ta": "கருவேப்பிலை பொடி"
+    },
+    "description": {
+      "en": "Made with curry leaves, chickpea lentils, black gram, red chilli, garlic and salt.",
+      "ta": "கருவேப்பிலை, கடலைப்பருப்பு, உளுத்தம்பருப்பு, சிவப்பு மிளகாய், பூண்டு மற்றும் உப்பு சேர்த்து தயாரிக்கப்பட்டது."
+    },
+    "image": "assets/CurryLeavesPowder.jpg",
+    "variants": [
+      {
+        "id": "250g",
+        "label": {
+          "en": "250 g",
+          "ta": "250 கிராம்"
+        },
+        "price": 120
+      }
+    ],
+    "active": true
+  },
+  {
+    "id": "pirandai-powder",
+    "category": "masala",
+    "name": {
+      "en": "Pirandai Powder",
+      "ta": "பிரண்டை பொடி"
+    },
+    "description": {
+      "en": "A traditional podi with pirandai, chickpea lentils, black gram, chilli, garlic, tamarind, asafoetida and sesame.",
+      "ta": "பிரண்டை, கடலைப்பருப்பு, உளுத்தம்பருப்பு, மிளகாய், பூண்டு, புளி, பெருங்காயம் மற்றும் எள் சேர்த்து தயாரிக்கப்பட்டது."
+    },
+    "image": "assets/PirandaiPowder.jpg",
+    "variants": [
+      {
+        "id": "250g",
+        "label": {
+          "en": "250 g",
+          "ta": "250 கிராம்"
+        },
+        "price": 200
+      }
+    ],
+    "active": true
+  },
+  {
+    "id": "moringa-leaf-powder",
+    "category": "masala",
+    "name": {
+      "en": "Moringa Leaf Powder",
+      "ta": "முருங்கை இலை பொடி"
+    },
+    "description": {
+      "en": "Made with moringa leaves, chickpea lentils, black gram, red chilli, garlic and salt.",
+      "ta": "முருங்கை இலை, கடலைப்பருப்பு, உளுத்தம்பருப்பு, சிவப்பு மிளகாய், பூண்டு மற்றும் உப்பு சேர்த்து தயாரிக்கப்பட்டது."
+    },
+    "image": "assets/MoringaLeafPowder.jpg",
+    "variants": [
+      {
+        "id": "250g",
+        "label": {
+          "en": "250 g",
+          "ta": "250 கிராம்"
+        },
+        "price": 150
+      }
+    ],
+    "active": true
+  },
+  {
+    "id": "pasiparuppu-laddu",
+    "category": "sweets",
+    "name": {
+      "en": "Pasiparuppu Laddu",
+      "ta": "பாசிப்பருப்பு லட்டு"
+    },
+    "description": {
+      "en": "Traditional laddu made with moong dal, ghee, cashew and sugar. Pack contains 6 pieces.",
+      "ta": "பாசிப்பருப்பு, நெய், முந்திரி மற்றும் சர்க்கரை சேர்த்து தயாரிக்கப்பட்ட பாரம்பரிய லட்டு. ஒரு பாக்கெட்டில் 6 லட்டுகள்."
+    },
+    "image": "assets/Laddu.jpg",
+    "variants": [
+      {
+        "id": "6pcs",
+        "label": {
+          "en": "6 pieces",
+          "ta": "6 துண்டுகள்"
+        },
+        "price": 110
+      }
+    ],
+    "active": true
+  }
+]
